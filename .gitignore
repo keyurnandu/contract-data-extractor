@@ -15,7 +15,8 @@ Product_Details.xlsx
 *.xlsx
 *.docx
 
-# Jupyter checkpoints
+# Jupyter notebooks and checkpoints
+*.ipynb
 .ipynb_checkpoints/
 
 # Python

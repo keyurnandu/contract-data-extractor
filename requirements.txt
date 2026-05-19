@@ -1,6 +1,5 @@
-openai
+openai>=1.0.0
 pandas
-tabulate
 PyPDF2
 python-docx
 openpyxl
